@@ -3,6 +3,15 @@
 ## Overview
 This is a backend system designed to optimize airport ride-pooling. It groups passengers into shared cabs based on their destination and capacity constraints, implementing dynamic pricing and detour limits.
 
+## Tech Stack
+-   **Language**: Python 3.10+
+-   **Framework**: FastAPI
+-   **Database**: SQLite (Dev) / PostgreSQL (Prod)
+-   **ORM**: SQLAlchemy
+-   **Migrations**: Alembic
+-   **Testing**: Pytest
+-   **Server**: Uvicorn
+
 ## Key Features
 -   **Ride Matching**: Greedy algorithm associates passengers with the optimal cab.
 -   **Luggage Constraints**: Enforces capacity limits to ensure trunk space.
